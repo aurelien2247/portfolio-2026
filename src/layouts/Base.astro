@@ -82,8 +82,9 @@ const person = JSON.stringify({
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={ui[lang].ogAlt} />
     <meta name="twitter:card" content="summary_large_image" />
-    <!-- L'icône de l'onglet : ma photo en rond ; en carré pour l'écran d'accueil d'un iPhone -->
-    <link rel="icon" type="image/png" href="/favicon.png" />
+    <!-- L'icône de l'onglet : ma photo aux coins arrondis ; en carré pour l'écran d'accueil d'un iPhone -->
+    <!-- « ?v= » : à augmenter quand l'icône change, sinon les navigateurs gardent l'ancienne en mémoire -->
+    <link rel="icon" type="image/png" href="/favicon.png?v=5" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
